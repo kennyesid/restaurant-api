@@ -1,0 +1,30 @@
+# Archivos de compilación y temporales
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.db
+*.log
+
+# Carpetas de caché de VS
+.vs/
+.vscode/
+
+# Dependencias (Nunca subir esto, se restauran desde NuGet)
+packages/
+**/packages/
+!**/packages/build/
+
+# Archivos de entorno y configuración local
+appsettings.Development.json
+appsettings.Local.json
+*.pem
+*.pfx
+
+# Carpeta de salida de Swagger / Documentación
+*.xml
+
+# Otros
+.DS_Store
