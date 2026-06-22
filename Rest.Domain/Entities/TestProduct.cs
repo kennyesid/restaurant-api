@@ -3,7 +3,7 @@ using System.ComponentModel.DataAnnotations;
 
 namespace Rest.Domain.Entities
 {
-    [Table("TestProducts", Schema = "res")]
+    [Table("TestProducts", Schema = "rest")]
     public class TestProduct : AuditTable
     {
         public int CategoryId { get; set; }

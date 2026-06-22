@@ -14,6 +14,7 @@ namespace Rest.Infrastructure.Context
         {
 
         }
+        public DbSet<Product> Products { get; set; }
         public DbSet<TestProduct> TestProducts { get; set; }
         public DbSet<Audit> Audit { get; set; }
         protected override void OnModelCreating(ModelBuilder modelBuilder)

@@ -10,7 +10,7 @@ namespace Rest.Domain.Entities
     public abstract class AuditTable
     {
         [Key]
-        public long Id { get; set; }
+        public int Id { get; set; }
         public DateTime CreatedAt { get; set; } = DateTime.Now;
         public string CreatedBy { get; set; }
         public DateTime? UpdatedAt { get; set; }

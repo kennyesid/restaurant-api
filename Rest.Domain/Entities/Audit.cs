@@ -8,7 +8,7 @@ using System.Threading.Tasks;
 
 namespace Rest.Domain.Entities
 {
-    [Table("Audit")]
+    [Table("Audit", Schema = "rest")]
     public class Audit
     {
         public Audit(string action, string tableName, string? detail, long recordId, string? currentChange)
